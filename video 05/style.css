@@ -1,0 +1,8 @@
+body{
+    height: 1000px;
+    width: 1000px;
+background-color: rgb(244, 232, 232) ;
+}
+table{
+    border: 2px solid black;
+}

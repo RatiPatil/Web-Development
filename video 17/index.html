@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selctor</title>
+    <style>
+        div {
+            background-color: red;
+        }
+
+        .red {
+            background-color: aquamarine;
+        }
+
+        #light {
+            background-color: bisque;
+        }
+
+        /* Child Selector */
+        div>p {
+            background-color: rgb(233, 207, 10);
+        }
+
+        /* Descedant Selector  */
+        div p {
+            background-color: rgb(10, 114, 233);
+        }
+
+        /* Universal Selector */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* pseudo Selector */
+        a:visited {
+            color: rgb(13, 255, 0);
+        }
+
+        a:link {
+            color: green;
+        }
+
+        a:active {
+            background-color: red;
+        }
+
+        a:hover {
+            background-color: blue;
+        }
+
+        p:first-child {
+            background-color: brown;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Element Selector -->
+    <div>
+        I am a ratikant Patil
+    </div>
+    <!-- Calss Selector -->
+    <div class="red">
+        I a also Ratikant Paitl
+    </div>
+    <!-- ID Selector -->
+    <div id="light">
+        This is a web
+        <article>
+
+            <p>this ia a paragraph</p>
+
+        </article>
+    </div>
+    <a href="https:www.google.com">Google </a>
+    <a href="https:www.facebook.com">Facebook </a>
+    <div class="one">
+        <p>I am first</p>
+        <p>I am second</p>
+    </div>
+</body>
+
+</html>

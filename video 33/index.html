@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+
+            background-color: rgb(200, 224, 224);
+        }
+
+        :root {
+            --color: rgb(210, 85, 8);
+            --seccolor: rgb(255, 255, 255);
+            --thirdcolor: rgb(21, 118, 12);
+
+        }
+
+        .nav ul {
+            display: flex;
+            background-color: bisque;
+
+        }
+
+        .nav ul li {
+
+            padding: 20px;
+            margin: 20px;
+            text-decoration: none;
+        }
+
+        .nav ul li:first-child {
+            background-color: var(--color);
+        }
+
+        .nav ul li:nth-of-type(2) {
+            background-color: var(--seccolor);
+        }
+
+        .nav ul li:nth-of-type(3) {
+            background-color: var(--thirdcolor);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <ul>
+            <li>Home </li>
+            <li>About </li>
+            <li>Contact us </li>
+        </ul>
+    </div>
+</body>
+
+</html>

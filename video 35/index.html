@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More CSS Selectors</title>
+    <style>
+        /* .box::first-line{
+color: red;
+        } */
+        /* .boxes * {
+            color: blue;
+            border: 2px solid black;
+            padding: 25px;
+        }
+
+        /* Attribute Selector */
+
+        /* [data-color="primary"] {
+
+
+            margin-top: 25px;
+            padding-top: 50px;
+        } */
+        /* Grouping Attribute selector */
+        /* p,a, .box,  [data-color="primary"] { 
+
+
+margin-top: 25px;
+padding-top: 50px;
+} */
+
+
+
+        /* .box:nth-child(even){
+    background-color: blue;
+} */
+
+
+        /* .box:nth-last-child(1){
+    background-color: red;
+} */
+
+
+        /* .boxes::before{
+    content: "Herry is good";
+} */
+
+        /* .boxes::after{
+    content: "raikant is good boy";
+    background-color: red;
+} */
+
+        /* ::selection{
+    color: turquoise;
+} */
+
+        /* .box::first-letter{
+    background-color: blueviolet;
+    font-size: 25px;
+} */
+
+
+        /* input::placeholder{
+    color: rgb(240, 21, 207);
+} */
+    </style>
+</head>
+
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe,
+            consectetur, ducimus magnam quo
+            repellendus dolore doloremque exercitationem dicta non minima esse nam in possimus ad! Lorem ipsum dolor sit
+            amet consectetur adipisicing elit. Dolor in, reiciendis laborum blanditiis repellat dicta. A esse
+            repudiandae quibusdam ex ipsam reiciendis adipisci eius sequi harum repellat necessitatibus ipsum cum,
+            perspiciatis reprehenderit corrupti id numquam ratione incidunt praesentium provident ullam molestiae!
+            Maxime eum similique numquam aliquid debitis. us!</div>
+        <div class="box"> Hey I am a box</div>
+        <div class="box">Hey I am another box</div>
+        <input type="text" placeholder="Type your name here">
+    </div>
+</body>
+
+</html>

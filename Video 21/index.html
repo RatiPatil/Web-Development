@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seficitiy</title>
+    <style>
+        /* The specificity value is is 1 */
+        h1 {
+            color: red;
+
+        }
+ /* The specificity value is is 10 */
+        .cred {
+            color: purple;
+        }
+ /* The specificity value is is 10+1 */
+        .cpurple {
+            color: aqua;
+        }
+ /* The specificity value is is 10 */
+        /* atttibute seletor */
+        /* [data-x=a] {
+            background-color: red;
+        } */
+    </style>
+</head>
+
+<body>
+    <div>
+        <h1 class="yellow cred cpurple data-x=" a"">Hey Ratikant </h1>
+    </div>
+</body>
+
+</html>
